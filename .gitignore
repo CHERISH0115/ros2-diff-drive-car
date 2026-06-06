@@ -1,0 +1,27 @@
+# 编译产物
+build/
+*.o
+*.d
+*.lst
+*.elf
+*.bin
+*.hex
+*.map
+
+# 预编译库
+*.a
+
+# IDE / 元数据
+.metadata/
+.settings/
+*.pdom
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+*.tar.gz
